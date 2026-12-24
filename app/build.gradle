@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.aivision.app'; compileSdk 35
+defaultConfig { applicationId 'com.aivision.app'; minSdk 26; targetSdk 34; versionCode 1; versionName '0.1' } }
+dependencies { implementation 'org.opencv:opencv:4.10.0' }
